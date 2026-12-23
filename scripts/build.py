@@ -70,6 +70,17 @@ def probe(uri):
         return {'uri': uri, 'status': 'unconfirmed', 'note': str(exc)}
 
 
+def merge_catalog(manual, discovered):
+    result = {}
+    for row in manual + discovered:
+        key = ' '.join(row['title'].split()).casefold()
+        if key not in result:
+            result[key] = dict(row)
+        elif row.get('titleRu') and not result[key].get('titleRu'):
+            result[key]['titleRu'] = row['titleRu']
+    return sorted(result.values(), key=lambda row: row['title'].casefold())
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--check-links', action='store_true')
@@ -77,6 +88,8 @@ def main():
     rows = json.loads((ROOT / 'data/approved.json').read_text(encoding='utf-8'))
     source = compile_source(rows)
     candidates = json.loads((ROOT / 'data/catalog.json').read_text(encoding='utf-8'))
+    discovered = json.loads((ROOT / 'data/discovered.json').read_text(encoding='utf-8'))
+    candidates = merge_catalog(candidates, discovered)
     write_json(ROOT / 'alawar.json', source)
     write_json(ROOT / 'docs/alawar.json', source)
     write_json(ROOT / 'docs/catalog.json', candidates)

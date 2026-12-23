@@ -1,6 +1,54 @@
 [
   {
+    "title": "A Tale For Anna",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate"
+  },
+  {
+    "title": "Alex Hunter: Lord of the Mind",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Claire's Cruisin Cafe 3: Fest Frenzy",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Crop Busters",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Dark Strokes 2: The Legend of the Snow Kingdom",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Dark Strokes: Sins Of The Fathers",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Dreamland Solitaire: Dragon's Fury",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
     "title": "Farm Frenzy 3",
+    "catalogUrl": "https://www.gametop.com/download-free-games/farm-frenzy-3/",
+    "status": "candidate",
+    "titleRu": "Весёлая ферма 3",
+    "source": "gametop"
+  },
+  {
+    "title": "Farm Frenzy 3: Ice Age",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
     "status": "candidate"
   },
@@ -10,7 +58,7 @@
     "status": "candidate"
   },
   {
-    "title": "Farm Frenzy 3: Ice Age",
+    "title": "Farm Frenzy Refreshed",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
     "status": "candidate"
   },
@@ -20,27 +68,101 @@
     "status": "candidate"
   },
   {
-    "title": "Farm Frenzy Refreshed",
+    "title": "Forbidden Secrets: Alien Town",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Forest Legends: The Call of Love",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Golden Rails 3: Road to Klondike",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Golden Rails: Harvest of Riddles",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Golden Rails: Tales of the Wild West",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Gourmania 2: Great Expectations",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
     "status": "candidate"
   },
   {
-    "title": "The Treasures of Montezuma 2",
+    "title": "Gourmania 3: Zoo Zoom",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
     "status": "candidate"
   },
   {
-    "title": "The Treasures of Montezuma 4",
+    "title": "Haunted Domains",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
-    "status": "candidate"
+    "status": "candidate",
+    "source": "gametop"
   },
   {
-    "title": "The Treasures of Montezuma 5",
+    "title": "Hermes: Tricks of Thanatos",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Heroes of Hellas 2",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Heroes of Hellas 3: Athens",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Heroes of Hellas 4: Birth of Legend",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Heroes of Hellas Origins: Part One",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Heroes of Hellas Origins: Part Two",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "House of 1000 Doors: Evil Inside",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
     "status": "candidate"
   },
   {
     "title": "House of 1000 Doors: Family Secrets",
+    "catalogUrl": "https://www.gametop.com/download-free-games/house-of-1000-doors-family-secrets-collectors-edition/",
+    "status": "candidate",
+    "titleRu": "Дом 1000 дверей: Семейные тайны",
+    "source": "gametop"
+  },
+  {
+    "title": "House of 1000 Doors: Serpent Flame",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
     "status": "candidate"
   },
@@ -50,27 +172,19 @@
     "status": "candidate"
   },
   {
-    "title": "House of 1000 Doors: Serpent Flame",
+    "title": "Moai 5: New-Generation",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
-    "status": "candidate"
+    "status": "candidate",
+    "source": "gametop"
   },
   {
-    "title": "House of 1000 Doors: Evil Inside",
+    "title": "Moai 6: Unexpected Guests",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
-    "status": "candidate"
+    "status": "candidate",
+    "source": "gametop"
   },
   {
-    "title": "Weird Park: Broken Tune",
-    "catalogUrl": "https://www.gametop.com/category/alawar.html",
-    "status": "candidate"
-  },
-  {
-    "title": "Weird Park 2: Scary Tales",
-    "catalogUrl": "https://www.gametop.com/category/alawar.html",
-    "status": "candidate"
-  },
-  {
-    "title": "Weird Park: The Final Show",
+    "title": "Motor Town: Soul of the Machine",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
     "status": "candidate"
   },
@@ -85,14 +199,57 @@
     "status": "candidate"
   },
   {
-    "title": "Gourmania 2: Great Expectations",
+    "title": "New Yankee 10: Under the Genies Thumb",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "New Yankee 12: Karma Tales",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "New Yankee 6: In Pharaoh's Court",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "New Yankee 7: Deer Hunters",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "New Yankee 8: Journey of Odysseus",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "New Yankee 9: The Evil Spellbook",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "New Yankee in Santa’s Service",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Psycho Train",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
     "status": "candidate"
   },
   {
-    "title": "Gourmania 3: Zoo Zoom",
+    "title": "Rescue Team 11: Planet Savers",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
-    "status": "candidate"
+    "status": "candidate",
+    "source": "gametop"
   },
   {
     "title": "Rescue Team 3",
@@ -106,6 +263,69 @@
   },
   {
     "title": "Rescue Team 5",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate"
+  },
+  {
+    "title": "Rescue Team 9: Evil Genius",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Rescue Team: Danger from Outer Space",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Robin Hood 3: Hail to the King",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "Snark Busters: Welcome to the Club",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate"
+  },
+  {
+    "title": "The Fog",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "The Other Side: Tower Of Souls Remaster",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "The Promised Land",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate"
+  },
+  {
+    "title": "The Saint: Abyss of Despair",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate",
+    "source": "gametop"
+  },
+  {
+    "title": "The Treasures of Montezuma 2",
+    "catalogUrl": "https://www.gametop.com/category/alawar.html",
+    "status": "candidate"
+  },
+  {
+    "title": "The Treasures of Montezuma 4",
+    "catalogUrl": "https://www.gametop.com/download-free-games/the-treasures-of-montezuma-4/",
+    "status": "candidate",
+    "titleRu": "Сокровища Монтесумы 4",
+    "source": "gametop"
+  },
+  {
+    "title": "The Treasures of Montezuma 5",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
     "status": "candidate"
   },
@@ -125,28 +345,26 @@
     "status": "candidate"
   },
   {
-    "title": "Motor Town: Soul of the Machine",
+    "title": "Weird Park 2: Scary Tales",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
     "status": "candidate"
   },
   {
-    "title": "Snark Busters: Welcome to the Club",
+    "title": "Weird Park: Broken Tune",
+    "catalogUrl": "https://www.gametop.com/download-free-games/weird-park-broken-tune-collectors-edition/",
+    "status": "candidate",
+    "titleRu": "Страшные сказки: Сломанная мелодия",
+    "source": "gametop"
+  },
+  {
+    "title": "Weird Park: The Final Show",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
     "status": "candidate"
   },
   {
-    "title": "Psycho Train",
+    "title": "World Keepers: Last Resort",
     "catalogUrl": "https://www.gametop.com/category/alawar.html",
-    "status": "candidate"
-  },
-  {
-    "title": "The Promised Land",
-    "catalogUrl": "https://www.gametop.com/category/alawar.html",
-    "status": "candidate"
-  },
-  {
-    "title": "A Tale For Anna",
-    "catalogUrl": "https://www.gametop.com/category/alawar.html",
-    "status": "candidate"
+    "status": "candidate",
+    "source": "gametop"
   }
 ]
