@@ -1,1 +1,1298 @@
-[]
+[
+  {
+    "title": "A Tale for Anna",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q115193659",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q115193659"
+  },
+  {
+    "title": "Action Ball",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q59315825",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q59315825"
+  },
+  {
+    "title": "Alex Gordon",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q116230300",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q116230300"
+  },
+  {
+    "title": "Alex Hunter: Lord of the Mind",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971235",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971235"
+  },
+  {
+    "title": "Ancient Stories: Gods of Egypt",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q108935287",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q108935287",
+    "titleRu": "Ancient Stories: Gods of Egypt"
+  },
+  {
+    "title": "Ancient Taxi",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120965080",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120965080",
+    "titleRu": "Такси Юрского периода"
+  },
+  {
+    "title": "Arctic Quest",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q70335108",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q70335108",
+    "titleRu": "Снежные загадки"
+  },
+  {
+    "title": "Armada Tanks",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q4034374",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q4034374"
+  },
+  {
+    "title": "Astral Masters",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q2868521",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q2868521",
+    "titleRu": "Владыки Астрала"
+  },
+  {
+    "title": "Baking Bustle",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969932",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969932"
+  },
+  {
+    "title": "Baking Bustle: Ashley’s Dream",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969939",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969939"
+  },
+  {
+    "title": "Ballad of Solar",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q124063330",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q124063330"
+  },
+  {
+    "title": "Beholder",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q27773357",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q27773357",
+    "titleRu": "Beholder"
+  },
+  {
+    "title": "Beholder - Blissful Sleep",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q116314395",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q116314395",
+    "titleRu": "Beholder - Blissful Sleep"
+  },
+  {
+    "title": "Beholder 2",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q69996312",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q69996312",
+    "titleRu": "Beholder 2"
+  },
+  {
+    "title": "Beholder 3",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q106414505",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q106414505"
+  },
+  {
+    "title": "Beholder: Conductor",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q133802506",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q133802506",
+    "titleRu": "Beholder: Conductor"
+  },
+  {
+    "title": "Brave Deeds of Rescue Team",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970609",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970609"
+  },
+  {
+    "title": "Brave Piglet",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q121086334",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q121086334"
+  },
+  {
+    "title": "Bubble Bobble Nostalgie",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q140471948",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q140471948",
+    "titleRu": "Bubble Bobble Nostalgie"
+  },
+  {
+    "title": "Catana",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970581",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970581"
+  },
+  {
+    "title": "Caves and Castles: Underworld",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971180",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971180"
+  },
+  {
+    "title": "Claire's Cruisin' Cafe",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969810",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969810"
+  },
+  {
+    "title": "Claire's Cruisin' Cafe: High Seas Cuisine",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969772",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969772"
+  },
+  {
+    "title": "Claws & Feathers",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q124064159",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q124064159"
+  },
+  {
+    "title": "Dark Angels: Masquerade of Shadows",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q106382373",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q106382373"
+  },
+  {
+    "title": "Dark Strokes: Sins of the Fathers",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q141189720",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q141189720",
+    "titleRu": "Dark Strokes: Sins of the Fathers"
+  },
+  {
+    "title": "Dark Strokes: The Legend of the Snow Kingdom",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971275",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971275",
+    "titleRu": "Dark Strokes: The Legend of the Snow Kingdom Collector’s Edition"
+  },
+  {
+    "title": "Diner Dash 2: Restaurant Rescue",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q974008",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q974008"
+  },
+  {
+    "title": "Discord Times",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q48946902",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q48946902",
+    "titleRu": "Времена Раздора"
+  },
+  {
+    "title": "Displaced",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971274",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971274",
+    "titleRu": "Displaced"
+  },
+  {
+    "title": "Distrust",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q38797456",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q38797456",
+    "titleRu": "Distrust"
+  },
+  {
+    "title": "Dreamland Solitaire",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970573",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970573"
+  },
+  {
+    "title": "Dreamland Solitaire: Dark Prophecy",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970580",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970580"
+  },
+  {
+    "title": "Dreamland Solitaire: Dragon's Fury",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970577",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970577"
+  },
+  {
+    "title": "Duskless: The Clockwork Army",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971216",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971216"
+  },
+  {
+    "title": "Elementary My Dear Majesty!",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971241",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971241"
+  },
+  {
+    "title": "Enchanted Cavern",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q52138643",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q52138643"
+  },
+  {
+    "title": "Eternal Journey: New Atlantis",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970339",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970339"
+  },
+  {
+    "title": "Farm Frenzy",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q124065727",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q124065727",
+    "titleRu": "Весёлая ферма"
+  },
+  {
+    "title": "Farm Frenzy 2",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q4109740",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q4109740",
+    "titleRu": "Весёлая ферма 2"
+  },
+  {
+    "title": "Farm Frenzy 3",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q110817178",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q110817178",
+    "titleRu": "Весёлая ферма 3"
+  },
+  {
+    "title": "Farm Frenzy 3: American Pie",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q124065728",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q124065728"
+  },
+  {
+    "title": "Farm Frenzy 4",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q124065729",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q124065729"
+  },
+  {
+    "title": "Farm Frenzy Collection",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q124065730",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q124065730"
+  },
+  {
+    "title": "Farm Frenzy: Heave Ho",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q124065731",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q124065731"
+  },
+  {
+    "title": "Farm Frenzy: Pizza Party!",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q4109739",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q4109739",
+    "titleRu": "Весёлая ферма. Печём пиццу"
+  },
+  {
+    "title": "Farm Frenzy: Refreshed",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969945",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969945"
+  },
+  {
+    "title": "Finders",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q124065821",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q124065821"
+  },
+  {
+    "title": "Flowery Vale",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q137033837",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q137033837"
+  },
+  {
+    "title": "Forest Legends: The Call of Love Collector's Edition",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970475",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970475"
+  },
+  {
+    "title": "Goblin Defenders: Steel‘n’ Wood",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970271",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970271"
+  },
+  {
+    "title": "Golden Rails: Road To Klondike",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969771",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969771"
+  },
+  {
+    "title": "Golden Rails: Small Town Story",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969794",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969794"
+  },
+  {
+    "title": "Golden Rails: Tales of the Wild West",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969739",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969739"
+  },
+  {
+    "title": "Golden Rails: Valuable Package",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969760",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969760"
+  },
+  {
+    "title": "Golden Rails: World’s Fair",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969767",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969767"
+  },
+  {
+    "title": "Hermes: Rescue Mission",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970792",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970792"
+  },
+  {
+    "title": "Hermes: Sibyls' Prophecy",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970605",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970605"
+  },
+  {
+    "title": "Hermes: The Fury of Megaera",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970618",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970618"
+  },
+  {
+    "title": "Hermes: Tricks of Thanatos",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970613",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970613"
+  },
+  {
+    "title": "Hermes: War of the Gods",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970795",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970795"
+  },
+  {
+    "title": "Heroes of Hellas 3: Athens",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970275",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970275"
+  },
+  {
+    "title": "Heroes Of Hellas 4: Birth Of Legend",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971161",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971161"
+  },
+  {
+    "title": "Heroes of Hellas Origins: Part One",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971164",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971164"
+  },
+  {
+    "title": "Heroes of Hellas Origins: Part Two",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971165",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971165"
+  },
+  {
+    "title": "Hidden Object 6-in-1 bundle",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970268",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970268"
+  },
+  {
+    "title": "Hidden Object Bundle 4 in 1",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970272",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970272"
+  },
+  {
+    "title": "Hidden Object Bundle 5 in 1",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970278",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970278"
+  },
+  {
+    "title": "Holly 2: Magic Land",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q51850343",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q51850343",
+    "titleRu": "Holly 2: Magic Land"
+  },
+  {
+    "title": "Hotel Mogul: Las Vegas",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971287",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971287"
+  },
+  {
+    "title": "House of 1000 Doors: Evil Inside",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970335",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970335"
+  },
+  {
+    "title": "House of 1000 Doors: Family Secrets",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970343",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970343"
+  },
+  {
+    "title": "House of 1000 Doors: Serpent Flame",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970341",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970341"
+  },
+  {
+    "title": "House of 1000 Doors: The Palm of Zoroaster",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970361",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970361"
+  },
+  {
+    "title": "House of Snark 6-in-1 Bundle",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970267",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970267"
+  },
+  {
+    "title": "Incredible Dracula 3: Family Secret",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970313",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970313"
+  },
+  {
+    "title": "Incredible Dracula 4: Games Of Gods",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970309",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970309"
+  },
+  {
+    "title": "Incredible Dracula: Chasing Love",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970315",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970315",
+    "titleRu": "Incredible Dracula: Chasing Love Collector's Edition"
+  },
+  {
+    "title": "Incredible Dracula: Legacy of the Valkyries",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970610",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970610"
+  },
+  {
+    "title": "Incredible Dracula: Ocean's Call",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970796",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970796"
+  },
+  {
+    "title": "Incredible Dracula: The Ice Kingdom",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970787",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970787"
+  },
+  {
+    "title": "Incredible Dracula: Vargosi Returns",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970786",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970786"
+  },
+  {
+    "title": "Incredible Dracula: Witches' Curse",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970789",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970789"
+  },
+  {
+    "title": "Joan Jade and the Gates of Xibalba",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q94949369",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q94949369"
+  },
+  {
+    "title": "Looking for Aliens",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q115870488",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q115870488"
+  },
+  {
+    "title": "Love Alchemy: A Heart In Winter",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971278",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971278"
+  },
+  {
+    "title": "Magic Ball",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q125525890",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q125525890"
+  },
+  {
+    "title": "Magic Ball 2",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q125525900",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q125525900"
+  },
+  {
+    "title": "Magic Ball 3",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q125525910",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q125525910"
+  },
+  {
+    "title": "Magic Ball 4",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q125525930",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q125525930"
+  },
+  {
+    "title": "Magic Encyclopedia: Moon Light",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971205",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971205"
+  },
+  {
+    "title": "Mahjongg Artifacts",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q83515982",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q83515982",
+    "titleRu": "Маджонг Артефакт"
+  },
+  {
+    "title": "Mahjongg Artifacts: Chapter 2",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q83516115",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q83516115",
+    "titleRu": "Маджонг Артефакт: Глава 2"
+  },
+  {
+    "title": "Merchants of the Caribbean",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969942",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969942"
+  },
+  {
+    "title": "Meridian: Age of Invention",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971243",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971243"
+  },
+  {
+    "title": "Mind's Eye: Secrets of the Forgotten",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971280",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971280",
+    "titleRu": "Mind's Eye: Secrets of the Forgotten"
+  },
+  {
+    "title": "Mountain Crime: Requital",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970470",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970470"
+  },
+  {
+    "title": "My Farm Life",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q121086605",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q121086605",
+    "titleRu": "Реальная ферма"
+  },
+  {
+    "title": "My Farm Life 2",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q121086628",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q121086628",
+    "titleRu": "Реальная ферма 2"
+  },
+  {
+    "title": "Natural Threat: Ominous Shores",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q16254255",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q16254255"
+  },
+  {
+    "title": "Necrosmith",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q113128516",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q113128516"
+  },
+  {
+    "title": "New Yankee 6: In Pharaoh's Court",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969756",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969756"
+  },
+  {
+    "title": "New Yankee 7: Deer Hunters",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969752",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969752"
+  },
+  {
+    "title": "New Yankee 8: Journey of Odysseus",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969730",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969730"
+  },
+  {
+    "title": "New Yankee 9: The Evil Spellbook",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969728",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969728"
+  },
+  {
+    "title": "New Yankee in King Arthur's Court 4",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969750",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969750"
+  },
+  {
+    "title": "New Yankee in King Arthur's Court 5",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969745",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969745"
+  },
+  {
+    "title": "New Yankee: Battle for the Bride",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969768",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969768"
+  },
+  {
+    "title": "New Yankee: Karma Tales",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969761",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969761"
+  },
+  {
+    "title": "New Yankee: Under the Genie's Thumb",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969726",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969726"
+  },
+  {
+    "title": "Paranormal Pursuit: The Gifted One Collector's Edition",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q124070358",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q124070358"
+  },
+  {
+    "title": "Prehistoric Tales",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971177",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971177"
+  },
+  {
+    "title": "Psycho Train",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971289",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971289",
+    "titleRu": "Psycho Train"
+  },
+  {
+    "title": "Ramses: Rise of Empire",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970798",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970798"
+  },
+  {
+    "title": "Rescue Team",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q124070653",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q124070653"
+  },
+  {
+    "title": "Rescue Team 2",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q124070654",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q124070654"
+  },
+  {
+    "title": "Rescue Team 3",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q124070655",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q124070655"
+  },
+  {
+    "title": "Rescue Team 4",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970829",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970829"
+  },
+  {
+    "title": "Rescue Team 5",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970826",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970826"
+  },
+  {
+    "title": "Rescue Team 6",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970841",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970841"
+  },
+  {
+    "title": "Rescue Team 7",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970840",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970840"
+  },
+  {
+    "title": "Rescue Team 8",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969946",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969946"
+  },
+  {
+    "title": "Rescue Team: Danger from Outer Space!",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970603",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970603"
+  },
+  {
+    "title": "Rescue Team: Evil Genius",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970784",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970784"
+  },
+  {
+    "title": "Rescue Team: Heist of the Century",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q111444227",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q111444227"
+  },
+  {
+    "title": "Rescue Team: Magnetic Storm",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970615",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970615"
+  },
+  {
+    "title": "Rescue Team: Planet Savers",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970608",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970608"
+  },
+  {
+    "title": "Rescue Team: Power Eaters",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970614",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970614"
+  },
+  {
+    "title": "Robin Hood: Country Heroes",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969935",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969935"
+  },
+  {
+    "title": "Robin Hood: Hail to the King",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969941",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969941"
+  },
+  {
+    "title": "Robin Hood: Spring of Life",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969936",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969936"
+  },
+  {
+    "title": "Robin Hood: Winds of Freedom",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969933",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969933"
+  },
+  {
+    "title": "Rose Riddle 2: Werewolf Shadow",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969737",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969737"
+  },
+  {
+    "title": "Rose Riddle: Fairy Tale Detective",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969743",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969743"
+  },
+  {
+    "title": "Rune Lord",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970570",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970570"
+  },
+  {
+    "title": "Sacra Terra: Angelic Night",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q106382352",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q106382352",
+    "titleRu": "Sacra Terra: Angelic Night"
+  },
+  {
+    "title": "Sacra Terra: Angelic Night - Collector's Edition",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q141482226",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q141482226"
+  },
+  {
+    "title": "Sacra Terra: Kiss of Death",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970328",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970328",
+    "titleRu": "Sacra Terra: Kiss of Death Collector’s Edition"
+  },
+  {
+    "title": "Settlement: Colossus",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q140461476",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q140461476",
+    "titleRu": "Settlement: Colossus"
+  },
+  {
+    "title": "Shtriga: Summer Camp",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971247",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971247"
+  },
+  {
+    "title": "Snowy: Fish Frenzy",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q121087933",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q121087933",
+    "titleRu": "Снежок. Рыбный дозор"
+  },
+  {
+    "title": "Snowy: Lunch Rush",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q121087935",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q121087935",
+    "titleRu": "Снежок. Обеденный переполох"
+  },
+  {
+    "title": "Snowy: Puzzle Islands",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q121087930",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q121087930",
+    "titleRu": "Снежок. Приключения на островах"
+  },
+  {
+    "title": "Snowy: Space Trip",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q121087931",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q121087931",
+    "titleRu": "Снежок. Приключения в космосе"
+  },
+  {
+    "title": "Snowy: The Bear's Adventures",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q80771882",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q80771882",
+    "titleRu": "Снежок: Приключения медвежонка"
+  },
+  {
+    "title": "Snowy: Treasure Hunter",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q121087932",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q121087932",
+    "titleRu": "Снежок. Охотник за сокровищами"
+  },
+  {
+    "title": "Snowy: Treasure Hunter 2",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q121087934",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q121087934",
+    "titleRu": "Снежок. Охотник за сокровищами 2"
+  },
+  {
+    "title": "Snowy: Treasure Hunter 3",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q121087936",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q121087936",
+    "titleRu": "Снежок. Охотник за сокровищами 3"
+  },
+  {
+    "title": "Stray Souls: Dollhouse Story",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q96310938",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q96310938",
+    "titleRu": "Stray Souls: Dollhouse Story"
+  },
+  {
+    "title": "Summer Resort Mogul",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971284",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971284"
+  },
+  {
+    "title": "Supercow",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q116481841",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q116481841",
+    "titleRu": "Supercow"
+  },
+  {
+    "title": "Swarog",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q127327623",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q127327623",
+    "titleRu": "Сварог"
+  },
+  {
+    "title": "The Beardless Wizard",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q122385300",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q122385300"
+  },
+  {
+    "title": "The Esoterica: Hollow Earth",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971246",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971246"
+  },
+  {
+    "title": "The Fog: Trap for Moths",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971226",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971226"
+  },
+  {
+    "title": "The Great Empire: Relic of Egypt",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970800",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970800"
+  },
+  {
+    "title": "The Jolly Gang's Misadventures in Africa",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970486",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970486",
+    "titleRu": "Масяня в полной Африке"
+  },
+  {
+    "title": "The Saint: Abyss of Despair",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971272",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971272"
+  },
+  {
+    "title": "The Snow Fable: Mystery of the Flame",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971199",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971199"
+  },
+  {
+    "title": "The Treasures of Montezuma 2",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q4427526",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q4427526",
+    "titleRu": "Сокровища Монтесумы 2"
+  },
+  {
+    "title": "The Treasures of Montezuma 3",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q124074777",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q124074777"
+  },
+  {
+    "title": "The Treasures of Montezuma 4",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q107424319",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q107424319"
+  },
+  {
+    "title": "Treasure Masters, Inc.: The Lost City",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120971281",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120971281"
+  },
+  {
+    "title": "Twisted Lands: Shadow Town",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q140447624",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q140447624"
+  },
+  {
+    "title": "Viking Brothers 2",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970477",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970477"
+  },
+  {
+    "title": "Viking Brothers 3",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970479",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970479"
+  },
+  {
+    "title": "Viking Brothers 4",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970483",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970483"
+  },
+  {
+    "title": "Viking Brothers 5",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969754",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969754"
+  },
+  {
+    "title": "Viking Brothers 6",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969741",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969741"
+  },
+  {
+    "title": "Viking Heroes",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969732",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969732"
+  },
+  {
+    "title": "Viking Heroes 2",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969782",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969782"
+  },
+  {
+    "title": "Viking Heroes 3",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969762",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969762"
+  },
+  {
+    "title": "Viking Heroes 4",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969723",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969723"
+  },
+  {
+    "title": "Viking Sisters",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969748",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969748"
+  },
+  {
+    "title": "Virtual Farm",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q121157524",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q121157524"
+  },
+  {
+    "title": "Weather Lord: Following the Princess",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120969758",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120969758",
+    "titleRu": "Weather Lord: Following the Princess Collector's Edition"
+  },
+  {
+    "title": "Wheely 8: Aliens",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q82901187",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q82901187"
+  },
+  {
+    "title": "World Keepers: Last Resort",
+    "catalogUrl": "https://www.wikidata.org/wiki/Q120970474",
+    "status": "candidate",
+    "source": "wikidata",
+    "wikidataId": "Q120970474"
+  }
+]
